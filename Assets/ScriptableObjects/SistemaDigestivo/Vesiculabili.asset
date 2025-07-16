@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8189052010fd1df49b8b70096d17e551, type: 3}
+  m_Name: Vesiculabili
+  m_EditorClassIdentifier: 
+  ItemName: "Ves\xEDcula Biliar"
+  ItemImage: {fileID: 21300000, guid: 3d4dd31405f58d541a59c2ddedbe69c6, type: 3}
+  ItemDescription: 
+  Item3DModel: {fileID: 169244526530288990, guid: ece059ce4843d4e41af46c00ab6f4ddf, type: 3}

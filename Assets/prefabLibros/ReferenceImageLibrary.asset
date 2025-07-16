@@ -1,0 +1,329 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 4844763726482778627
+  m_GuidHigh: 14468463394399568526
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4860604406544378163
+      m_GuidHigh: 291963298272638635
+    m_SerializedTextureGuid:
+      m_GuidLow: 1208257304019517169
+      m_GuidHigh: 12813853990601206792
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: corazon
+    m_Texture: {fileID: 2800000, guid: cb5abef1979d10c408ac815150f4d3b1, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5162983705759814121
+      m_GuidHigh: 14699503848055266747
+    m_SerializedTextureGuid:
+      m_GuidLow: 793809686937657214
+      m_GuidHigh: 16958316967485921128
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: esofa
+    m_Texture: {fileID: 2800000, guid: 592edf7e2db40b0468577ad36e0b58eb, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4773343886826012779
+      m_GuidHigh: 11944164993600745114
+    m_SerializedTextureGuid:
+      m_GuidLow: 7247646144611416785
+      m_GuidHigh: 16756102108859069978
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: estoma
+    m_Texture: {fileID: 2800000, guid: d34afad1cfc464941af6b72217a289e8, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5524339934623133593
+      m_GuidHigh: 16232188883958947213
+    m_SerializedTextureGuid:
+      m_GuidLow: 17394294897574433199
+      m_GuidHigh: 1588611331647274808
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: higa
+    m_Texture: {fileID: 2800000, guid: e85051aff30cf16438fffedc96e10b16, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4718449251646703588
+      m_GuidHigh: 4481103684520504506
+    m_SerializedTextureGuid:
+      m_GuidLow: 6414469352462501025
+      m_GuidHigh: 14398161695062937096
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: intes
+    m_Texture: {fileID: 2800000, guid: 082844a1c5e4590408cedce4c68bd0c7, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5308549510341907134
+      m_GuidHigh: 7824620972239704511
+    m_SerializedTextureGuid:
+      m_GuidLow: 12525895439336465859
+      m_GuidHigh: 6057386361973465611
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: pancre
+    m_Texture: {fileID: 2800000, guid: 7b55e5c3eb89add40b62b984cd281054, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5761950076689026101
+      m_GuidHigh: 16240990218502488971
+    m_SerializedTextureGuid:
+      m_GuidLow: 15034285305421273211
+      m_GuidHigh: 2524821478272530488
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: vesicu
+    m_Texture: {fileID: 2800000, guid: 8982987b82d4d0a438f8b5e5c1f70923, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5366702503951194818
+      m_GuidHigh: 18189563271066371994
+    m_SerializedTextureGuid:
+      m_GuidLow: 15565751349897783403
+      m_GuidHigh: 13386609437562310282
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: tiro
+    m_Texture: {fileID: 2800000, guid: c0b6e86ba861d8048a0ecbb05bcac6b9, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5173243169191105649
+      m_GuidHigh: 15446701444673616826
+    m_SerializedTextureGuid:
+      m_GuidLow: 6270353837738242309
+      m_GuidHigh: 13624474052603049865
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: supra
+    m_Texture: {fileID: 2800000, guid: fa653105c59757048977ee1cf7da13bd, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4982297216271439722
+      m_GuidHigh: 12767285875245717889
+    m_SerializedTextureGuid:
+      m_GuidLow: 9071456405938075181
+      m_GuidHigh: 17129062494689767160
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: costi
+    m_Texture: {fileID: 2800000, guid: df61762d49897de4f82e73d395a7b6ed, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5421891699909813002
+      m_GuidHigh: 14532084357302929808
+    m_SerializedTextureGuid:
+      m_GuidLow: 6360236378959927609
+      m_GuidHigh: 3151722765181759353
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: craneo
+    m_Texture: {fileID: 2800000, guid: e76c59391949584479af2b09282bbd2b, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5528483967796548465
+      m_GuidHigh: 9116377503677065643
+    m_SerializedTextureGuid:
+      m_GuidLow: 7130435065051682664
+      m_GuidHigh: 9059397115962596984
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: femur
+    m_Texture: {fileID: 2800000, guid: ba65176864e962f4781e26a0ad71b97d, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4683630185840174331
+      m_GuidHigh: 8545647347751505541
+    m_SerializedTextureGuid:
+      m_GuidLow: 11593397141560227008
+      m_GuidHigh: 2669629743219889016
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: hume
+    m_Texture: {fileID: 2800000, guid: 9ab9f4c00546a0e47853706e1b6e0c25, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5171668116365170487
+      m_GuidHigh: 12537060200422889121
+    m_SerializedTextureGuid:
+      m_GuidLow: 4198560547953755025
+      m_GuidHigh: 15063088262941303368
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: pelvi
+    m_Texture: {fileID: 2800000, guid: ccc0c39148923a4448e2f8acf7d60ad1, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5649486433687848150
+      m_GuidHigh: 15069609349641514687
+    m_SerializedTextureGuid:
+      m_GuidLow: 13287024334893555209
+      m_GuidHigh: 602311372023008378
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: ryc
+    m_Texture: {fileID: 2800000, guid: 234d1e09fe3cb8647a0c9c6d00d75b08, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5431489681107141938
+      m_GuidHigh: 6850866724670800554
+    m_SerializedTextureGuid:
+      m_GuidLow: 10589316328326193521
+      m_GuidHigh: 4116762552804826586
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: baso
+    m_Texture: {fileID: 2800000, guid: 94206171cf1892f4dadd8ff0baad2139, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5648049065385059912
+      m_GuidHigh: 3373706111580474005
+    m_SerializedTextureGuid:
+      m_GuidLow: 10066745798871323859
+      m_GuidHigh: 17248721298215072778
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: gangli
+    m_Texture: {fileID: 2800000, guid: d9e194d343f78bb40af4d211a2c45fef, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5552281768987836797
+      m_GuidHigh: 16612952100039881095
+    m_SerializedTextureGuid:
+      m_GuidLow: 9773959111060946213
+      m_GuidHigh: 10304907099807483482
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: timo
+    m_Texture: {fileID: 2800000, guid: dffafd25140687a45a066dd76862028f, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5497627660721262161
+      m_GuidHigh: 16100045792952364203
+    m_SerializedTextureGuid:
+      m_GuidLow: 5716430774581679459
+      m_GuidHigh: 9669220807902343947
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: adbo
+    m_Texture: {fileID: 2800000, guid: a60d5563d7804f540bb3d55518f92f86, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5243862877247577766
+      m_GuidHigh: 12620873994296192431
+    m_SerializedTextureGuid:
+      m_GuidLow: 2955649373440720661
+      m_GuidHigh: 9090540596819709674
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: biceps
+    m_Texture: {fileID: 2800000, guid: 088a3f1593722904eaceb4518216287e, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5570041122537046043
+      m_GuidHigh: 14332489575325652376
+    m_SerializedTextureGuid:
+      m_GuidLow: 11634044942675566143
+      m_GuidHigh: 13278504707587183466
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: cuadri
+    m_Texture: {fileID: 2800000, guid: 4d1b5e3f6e3ca1746a1316d4adb946b8, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4842574875047560629
+      m_GuidHigh: 3099763155607192982
+    m_SerializedTextureGuid:
+      m_GuidLow: 10931639165086639253
+      m_GuidHigh: 10646286375905927496
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: pecto
+    m_Texture: {fileID: 2800000, guid: ffbca495fbe697b44821f46c0d35bf93, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5384037901760272931
+      m_GuidHigh: 15734057032532291998
+    m_SerializedTextureGuid:
+      m_GuidLow: 6977447381803410041
+      m_GuidHigh: 849648263040063082
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: cerebro
+    m_Texture: {fileID: 2800000, guid: f75f2279df6c60d46ad687f6978eca0b, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4693547638112700196
+      m_GuidHigh: 1867900950249497535
+    m_SerializedTextureGuid:
+      m_GuidLow: 14655864492533600399
+      m_GuidHigh: 16594946154020768889
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: espinal
+    m_Texture: {fileID: 2800000, guid: 19b9d08f171bcb64798c24719a174de6, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5761148912232245393
+      m_GuidHigh: 12559947081969851281
+    m_SerializedTextureGuid:
+      m_GuidLow: 18402918915098772817
+      m_GuidHigh: 6704757203313111867
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: testi
+    m_Texture: {fileID: 2800000, guid: 1cc785514d40ff643b33b83027150c5d, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4751421218489996613
+      m_GuidHigh: 7075870159829145787
+    m_SerializedTextureGuid:
+      m_GuidLow: 9175138468337284395
+      m_GuidHigh: 17981263791287295608
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: bronqui
+    m_Texture: {fileID: 2800000, guid: 3243f52ba3d37f5478de453c26488af9, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4744510799347664460
+      m_GuidHigh: 6732258873442558080
+    m_SerializedTextureGuid:
+      m_GuidLow: 7531187039540450892
+      m_GuidHigh: 11198785596338835209
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: diafrag
+    m_Texture: {fileID: 2800000, guid: e4d5964c26b56884098f89892a146a9b, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4712002068909492009
+      m_GuidHigh: 7029161304210024605
+    m_SerializedTextureGuid:
+      m_GuidLow: 1933387395339647911
+      m_GuidHigh: 1867148725005320008
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: pulmo
+    m_Texture: {fileID: 2800000, guid: b06ffba7c5971ad448ffc370df71e919, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5576930240347265883
+      m_GuidHigh: 18062455649995400368
+    m_SerializedTextureGuid:
+      m_GuidLow: 3626610300411906955
+      m_GuidHigh: 17519616911026500649
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: traqu
+    m_Texture: {fileID: 2800000, guid: 86d30b8b4eda32542934a9f6c12e22f3, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5408961012352627273
+      m_GuidHigh: 3028211448220576934
+    m_SerializedTextureGuid:
+      m_GuidLow: 17867110978488667630
+      m_GuidHigh: 7066738295691773738
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: "Ri\xF1ones"
+    m_Texture: {fileID: 2800000, guid: 5b4c8deebac5f7f42a875beb09191262, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5212398153706290208
+      m_GuidHigh: 3674825369873782204
+    m_SerializedTextureGuid:
+      m_GuidLow: 14885715805984355948
+      m_GuidHigh: 17252433482677782713
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: veji
+    m_Texture: {fileID: 2800000, guid: 5b1d766cafa8ce94b988105ed8f46cef, type: 3}

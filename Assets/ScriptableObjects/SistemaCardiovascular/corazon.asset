@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8189052010fd1df49b8b70096d17e551, type: 3}
+  m_Name: corazon
+  m_EditorClassIdentifier: 
+  ItemName: "Coraz\xF3n"
+  ItemImage: {fileID: 21300000, guid: 106d5e7f4563d7748b58792860216bf3, type: 3}
+  ItemDescription: 
+  Item3DModel: {fileID: 2128141830402813856, guid: ec6ba8db75fd15f4e94b6a4560bcfd78, type: 3}
