@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8189052010fd1df49b8b70096d17e551, type: 3}
+  m_Name: Bronquios
+  m_EditorClassIdentifier: 
+  ItemName: Bronquios
+  ItemImage: {fileID: 21300000, guid: 48dc83d82abb8f94d99447e5dfac3891, type: 3}
+  ItemDescription: 
+  Item3DModel: {fileID: 34451802784777097, guid: fc9db50d0970b6740891dadf6afd3b9a, type: 3}

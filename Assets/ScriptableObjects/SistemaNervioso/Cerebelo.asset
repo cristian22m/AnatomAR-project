@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8189052010fd1df49b8b70096d17e551, type: 3}
+  m_Name: Cerebelo
+  m_EditorClassIdentifier: 
+  ItemName: Cerebelo
+  ItemImage: {fileID: 21300000, guid: 117a37e7d42461b47867ebc6f7dab91e, type: 3}
+  ItemDescription: 
+  Item3DModel: {fileID: 8726097445198741994, guid: b1b4f0ff6cb0d944fac9d5972f3b7850, type: 3}
